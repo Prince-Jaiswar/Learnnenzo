@@ -63,6 +63,53 @@ Learnnenzo aims to address these challenges through a centralized platform that 
 - Change account password.
 - Customize the application appearance with Chocolate, Light, and Dark themes.
 
+## Application Screenshots
+
+### 1. Landing Page
+![Learnnenzo Landing Page](docs/screenshots/landing-page.png)
+
+### 2. Authentication
+
+**Login**
+![Login Page](docs/screenshots/login.png)
+
+**Sign Up**
+![Sign Up Page](docs/screenshots/sign-up.png)
+
+### 3. Student Dashboard
+![Student Dashboard](docs/screenshots/dashboard.png)
+
+### 4. Study Material Library
+![Study Material Library](docs/screenshots/library.png)
+
+### 5. AI Quiz Generator
+![AI Quiz Generator](docs/screenshots/ai-quiz.png)
+
+### 6. Quiz Results
+![Quiz Results](docs/screenshots/quiz-results.png)
+
+### 7. Study Planner
+![Study Planner](docs/screenshots/study-planner.png)
+![Study Planner Calendar](docs/screenshots/study-planner1.png)
+![Study Planner Tasks](docs/screenshots/study-planner2.png)
+
+### 8. Learning Progress
+![Learning Progress](docs/screenshots/progress.png)
+
+### 9. Student Profile
+![Student Profile](docs/screenshots/profile.png)
+
+### 10. Application Settings
+![Application Settings](docs/screenshots/settings.png)
+
+### 11. Theme Options
+
+**Light Theme**
+![Light Theme](docs/screenshots/light-theme.png)
+
+**Dark Theme**
+![Dark Theme](docs/screenshots/dark-theme.png)
+
 ## Technology Stack
 
 | Technology | Purpose |
@@ -80,44 +127,21 @@ Learnnenzo aims to address these challenges through a centralized platform that 
 | PDF.js | PDF processing support |
 | Lucide React | Application icons |
 
-## Application Screenshots
 
-Add genuine screenshots of your application below.
-
-### Landing Page
-[Insert landing page screenshot here]
-
-### Student Dashboard
-[Insert dashboard screenshot here]
-
-### My Library
-[Insert library screenshot here]
-
-### AI Quiz Generator
-[Insert quiz generator screenshot here]
-
-### Quiz Results
-[Insert quiz results screenshot here]
-
-### Study Planner
-[Insert study planner screenshot here]
-
-### Progress Tracking
-[Insert progress tracking screenshot here]
-
-### Profile and Settings
-[Insert profile and settings screenshots here]
 
 ## Application Workflow
 
-1. Students register or log in to their accounts.
-2. They access their personalized dashboard.
-3. Students upload PDF study materials to their Library.
-4. They select a PDF to generate an AI-powered quiz.
-5. Google Gemini processes the extracted study content and generates quiz questions.
-6. Students attempt quizzes and review their scores.
-7. Students organize their study sessions through the Study Planner.
-8. They monitor their quiz performance and study activity through Progress Tracking.
+The Learnnenzo application follows a simple workflow:
+
+1. **User Authentication:** Students register or log in to access their accounts.
+2. **Dashboard Access:** After authentication, students are directed to their personalized dashboard.
+3. **Study Material Upload:** Students upload their PDF study materials to the My Library section.
+4. **Quiz Creation:** Students select an uploaded PDF to generate an AI-powered quiz.
+5. **AI Processing:** The application extracts text from the selected PDF and uses Google Gemini AI to generate multiple-choice questions based on the study content.
+6. **Quiz Attempt:** Students answer the generated questions and review their quiz scores.
+7. **Study Planning:** Students create and manage their study sessions using the Study Planner.
+8. **Progress Monitoring:** Students review their quiz performance and study activity through the Progress Tracking section.
+
 
 ## Installation and Setup
 
