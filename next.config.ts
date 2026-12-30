@@ -1,7 +1,11 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+
+  allowedDevOrigins: ["labored-lifter-cherub.ngrok-free.dev"],
+
+  serverExternalPackages: ["pdf-parse", "@napi-rs/canvas"],
+
   turbopack: {
     rules: {
       "*.css": {

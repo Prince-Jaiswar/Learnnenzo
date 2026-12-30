@@ -1,26 +1,167 @@
+
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+:root,
+[data-theme="chocolate"] {
+  --background: #493027;
+  --foreground: #fff3df;
+  --brown: #493027;
+  --soft-brown: #80685a;
+  --terracotta: #c97855;
+  --gold: #e7b982;
+  --cream: #fff3df;
+  --paper: #eee1d0;
+  --heading: #fff3df;
+  --muted: #80685a;
+  --card: #fff3df;
+  --card-text: #493027;
+  --border: #80685a;
+  --section-overlay: rgba(0, 0, 0, 0.453);
+  --footer-bg: rgba(0, 0, 0, 0.775);
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+[data-theme="light"] {
+  --background: #f8f6f2;
+  --foreground: #29231f;
+  --brown: #f8f6f2;
+  --soft-brown: #655b53;
+  --terracotta: #a94f32;
+  --gold: #9a682c;
+  --cream: #ffffff;
+  --paper: #eee9e1;
+  --heading: #29231f;
+  --muted: #655b53;
+  --card: #ffffff;
+  --card-text: #29231f;
+  --border: #e3ddd4;
+  --section-overlay: rgba(255, 255, 255, 0.75);
+  --footer-bg: #eae4dc;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+[data-theme="dark"] {
+  --background: #000000;
+  --foreground: #f5f0e8;
+  --brown: #000000;
+  --soft-brown: #c2b8ad;
+  --terracotta: #e49a78;
+  --gold: #edc58c;
+  --cream: #171717;
+  --paper: #242424;
+  --heading: #f5f0e8;
+  --muted: #c2b8ad;
+  --card: #171717;
+  --card-text: #f5f0e8;
+  --border: #38332f;
+  --section-overlay: rgba(0, 0, 0, 0.65);
+  --footer-bg: #090909;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  min-height: 100%;
 }
 
 body {
-  background: var(--background);
+  margin: 0;
+  min-height: 100vh;
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-inter), Arial, sans-serif;
+  background: var(--background);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.font-merriweather {
+  font-family: var(--font-merriweather), Georgia, serif;
+}
+
+.font-lora {
+  font-family: var(--font-lora), Georgia, serif;
+}
+
+.font-inter {
+  font-family: var(--font-inter), Arial, sans-serif;
+}
+
+a {
+  text-decoration: none;
+}
+
+::selection {
+  background: var(--gold);
+  color: var(--brown);
+}
+
+.site-background {
+  min-height: 100vh;
+  background-color: var(--background);
+  color: var(--foreground);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.hero-background {
+  background: transparent;
+}
+
+.nav-link {
+  position: relative;
+  color: var(--foreground);
+  font-size: 13px;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+  color: var(--gold);
+}
+
+.nav-link::after {
+  position: absolute;
+  bottom: -7px;
+  left: 0;
+  width: 0;
+  height: 1px;
+  background: var(--gold);
+  content: "";
+  transition: width 0.3s ease;
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
+
+section {
+  scroll-margin-top: 30px;
+}
+
+#about,
+#features,
+#journey {
+  background-color: var(--section-overlay);
+}
+
+.feature-card {
+  background: var(--card);
+  color: var(--card-text);
+  backdrop-filter: blur(5px);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+footer {
+  background: var(--footer-bg);
+  color: var(--foreground);
+}
+
+@media (max-width: 640px) {
+  .hero-background {
+    min-height: 760px;
+    background-position: center top;
+  }
+
+  .site-background {
+    background-size: 100% auto;
+  }
 }
